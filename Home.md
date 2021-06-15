@@ -2,6 +2,7 @@
 
 The link of each problem is attached to the problem name. Click on the problem to see the description. I also attached tags beside the problems. The tag can mean a certain approach, data structure, algorithm, or Codeforces rating of that problem.
 
+* [Beautiful String](https://codeforces.com/contest/1265/problem/A) `constructive algorithms` `greedy` `*1000`
 * [Changing Volume](https://codeforces.com/contest/1255/problem/A) `math` `*800`
 * [Fridge Lockers](https://codeforces.com/contest/1255/problem/B) `graphs` `implementation` `*1100`
 * [Math Problem](https://codeforces.com/contest/1262/problem/A) `greedy` `math` `*1100`

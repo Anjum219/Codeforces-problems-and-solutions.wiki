@@ -1,7 +1,8 @@
 ## _Welcome to the Codeforces-problems-and-solutions wiki!_
 
-The link of each problem is attached to the problem name. Click on the problem to see the description. I also attached tags beside the problems. The tag can mean a certain approach, data structure, algorithm, or Codeforces rating of that problem.
+The link of each problem is attached to the problem name. Click on the problem to see the description. Go to the [code](https://github.com/Anjum219/Codeforces-problems-and-solutions) section to find the solutions named after the problems. I also attached tags beside the problems. The tag can mean a certain approach, data structure, algorithm, or Codeforces rating of that problem.
 
+* [Beautiful Regional Contest](https://codeforces.com/contest/1265/problem/C) `greedy` `implementation` `*1500`
 * [Beautiful String](https://codeforces.com/contest/1265/problem/A) `constructive algorithms` `greedy` `*1000`
 * [Changing Volume](https://codeforces.com/contest/1255/problem/A) `math` `*800`
 * [Fridge Lockers](https://codeforces.com/contest/1255/problem/B) `graphs` `implementation` `*1100`

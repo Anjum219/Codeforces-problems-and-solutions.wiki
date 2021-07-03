@@ -5,6 +5,7 @@ The link of each problem is attached to the problem name. Click on the problem t
 * [Beautiful Regional Contest](https://codeforces.com/contest/1265/problem/C) `greedy` `implementation` `*1500`
 * [Beautiful String](https://codeforces.com/contest/1265/problem/A) `constructive algorithms` `greedy` `*1000`
 * [Changing Volume](https://codeforces.com/contest/1255/problem/A) `math` `*800`
+* [Equation](https://codeforces.com/contest/1269/problem/A) `brute force` `math` `*800`
 * [Fridge Lockers](https://codeforces.com/contest/1255/problem/B) `graphs` `implementation` `*1100`
 * [Math Problem](https://codeforces.com/contest/1262/problem/A) `greedy` `math` `*1100`
 * [Snow Walking Robot](https://codeforces.com/contest/1272/problem/B) `constructive algorithms` `greedy` `implementation` `*1200`

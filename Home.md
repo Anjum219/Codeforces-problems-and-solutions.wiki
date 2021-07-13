@@ -7,6 +7,7 @@ The link of each problem is attached to the problem name. Click on the problem t
 * [Changing Volume](https://codeforces.com/contest/1255/problem/A) `math` `*800`
 * [Divisibility Problem](https://codeforces.com/contest/1328/problem/A) `math` `*800`
 * [Equation](https://codeforces.com/contest/1269/problem/A) `brute force` `math` `*800`
+* [Exercising Walk](https://codeforces.com/contest/1332/problem/A) `greedy` `implementation` `math` `*1100`
 * [Fridge Lockers](https://codeforces.com/contest/1255/problem/B) `graphs` `implementation` `*1100`
 * [K-th Beautiful String](https://codeforces.com/contest/1328/problem/B) `binary search` `brute force` `combinatorics` `implementation` `math` `1300`
 * [Kuroni and the Gifts](https://codeforces.com/contest/1305/problem/A) `brute force` `constructive algorithms` `greedy` `sortings` `*800`

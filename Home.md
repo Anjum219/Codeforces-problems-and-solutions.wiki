@@ -5,6 +5,7 @@ The link of each problem is attached to the problem name. Click on the problem t
 * [Beautiful Regional Contest](https://codeforces.com/contest/1265/problem/C) `greedy` `implementation` `*1500`
 * [Beautiful String](https://codeforces.com/contest/1265/problem/A) `constructive algorithms` `greedy` `*1000`
 * [Changing Volume](https://codeforces.com/contest/1255/problem/A) `math` `*800`
+* [Composite Coloring](https://codeforces.com/contest/1332/problem/B) `brute force` `constructive algorithms` `greedy` `math` `number theory` `*1400`
 * [Divisibility Problem](https://codeforces.com/contest/1328/problem/A) `math` `*800`
 * [Equation](https://codeforces.com/contest/1269/problem/A) `brute force` `math` `*800`
 * [Exercising Walk](https://codeforces.com/contest/1332/problem/A) `greedy` `implementation` `math` `*1100`

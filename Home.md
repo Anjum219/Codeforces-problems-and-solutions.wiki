@@ -12,6 +12,7 @@ The link of each problem is attached to the problem name. Click on the problem t
 * [Fridge Lockers](https://codeforces.com/contest/1255/problem/B) `graphs` `implementation` `*1100`
 * [K-th Beautiful String](https://codeforces.com/contest/1328/problem/B) `binary search` `brute force` `combinatorics` `implementation` `math` `1300`
 * [Kuroni and the Gifts](https://codeforces.com/contest/1305/problem/A) `brute force` `constructive algorithms` `greedy` `sortings` `*800`
+* [Little Artem](https://codeforces.com/contest/1333/problem/A) `constructive algorithms` `*1000`
 * [Math Problem](https://codeforces.com/contest/1262/problem/A) `greedy` `math` `*1100`
 * [Snow Walking Robot](https://codeforces.com/contest/1272/problem/B) `constructive algorithms` `greedy` `implementation` `*1200`
 * [Ternary XOR](https://codeforces.com/contest/1328/problem/C) `greedy` `implementation` `*1200`

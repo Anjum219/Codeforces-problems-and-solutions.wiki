@@ -2,10 +2,13 @@
 
 The link of each problem is attached to the problem name. Click on the problem to see the description. Go to the [code](https://github.com/Anjum219/Codeforces-problems-and-solutions) section to find the solutions named after the problems. I also attached tags beside the problems. The tag can mean a certain approach, data structure, algorithm, or Codeforces rating of that problem.
 
+* [Anti-Sudoku](https://codeforces.com/contest/1335/problem/D) `constructive algorithms` `implementation` `*1300`
 * [Beautiful Regional Contest](https://codeforces.com/contest/1265/problem/C) `greedy` `implementation` `*1500`
 * [Beautiful String](https://codeforces.com/contest/1265/problem/A) `constructive algorithms` `greedy` `*1000`
+* [Candies and Two Sisters](https://codeforces.com/contest/1335/problem/A) `math` `*800`
 * [Changing Volume](https://codeforces.com/contest/1255/problem/A) `math` `*800`
 * [Composite Coloring](https://codeforces.com/contest/1332/problem/B) `brute force` `constructive algorithms` `greedy` `math` `number theory` `*1400`
+* [Construct the String](https://codeforces.com/contest/1335/problem/B) `constructive algorithms` `*900`
 * [Divisibility Problem](https://codeforces.com/contest/1328/problem/A) `math` `*800`
 * [Equation](https://codeforces.com/contest/1269/problem/A) `brute force` `math` `*800`
 * [Exercising Walk](https://codeforces.com/contest/1332/problem/A) `greedy` `implementation` `math` `*1100`
@@ -19,3 +22,4 @@ The link of each problem is attached to the problem name. Click on the problem t
 * [Ternary XOR](https://codeforces.com/contest/1328/problem/C) `greedy` `implementation` `*1200`
 * [Three Friends](https://codeforces.com/contest/1272/problem/A) `brute force` `greedy` `math` `sortings` `*900`
 * [Two Rival Students](https://codeforces.com/contest/1257/problem/A) `greedy` `math` `*800`
+* [Two Teams Composing](https://codeforces.com/contest/1335/problem/C) `binary search` `greedy` `implementation` `sortings` `*1100`

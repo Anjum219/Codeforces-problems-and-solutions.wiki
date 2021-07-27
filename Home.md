@@ -5,6 +5,7 @@ The link of each problem is attached to the problem name. Click on the problem t
 * [Anti-Sudoku](https://codeforces.com/contest/1335/problem/D) `constructive algorithms` `implementation` `*1300`
 * [Beautiful Regional Contest](https://codeforces.com/contest/1265/problem/C) `greedy` `implementation` `*1500`
 * [Beautiful String](https://codeforces.com/contest/1265/problem/A) `constructive algorithms` `greedy` `*1000`
+* [Box](https://codeforces.com/contest/1262/problem/B) `constructive algorithms` `*1200`
 * [Candies and Two Sisters](https://codeforces.com/contest/1335/problem/A) `math` `*800`
 * [Changing Volume](https://codeforces.com/contest/1255/problem/A) `math` `*800`
 * [Composite Coloring](https://codeforces.com/contest/1332/problem/B) `brute force` `constructive algorithms` `greedy` `math` `number theory` `*1400`
@@ -13,11 +14,13 @@ The link of each problem is attached to the problem name. Click on the problem t
 * [Equation](https://codeforces.com/contest/1269/problem/A) `brute force` `math` `*800`
 * [Exercising Walk](https://codeforces.com/contest/1332/problem/A) `greedy` `implementation` `math` `*1100`
 * [Fridge Lockers](https://codeforces.com/contest/1255/problem/B) `graphs` `implementation` `*1100`
+* [Happy Birthday, Polycarp!](https://codeforces.com/contest/1277/problem/A) `implementation` `*1000`
 * [Ichihime and Triangle](https://codeforces.com/contest/1337/problem/A) `constructive algorithms` `math` `*800`
 * [Kana and Dragon Quest game](https://codeforces.com/contest/1337/problem/B) `greedy` `implementation` `math` `*900`
 * [K-th Beautiful String](https://codeforces.com/contest/1328/problem/B) `binary search` `brute force` `combinatorics` `implementation` `math` `1300`
 * [Kind Anton](https://codeforces.com/contest/1333/problem/B) `greedy` `implementation` `*1100`
 * [Kuroni and the Gifts](https://codeforces.com/contest/1305/problem/A) `brute force` `constructive algorithms` `greedy` `sortings` `*800`
+* [Linova and Kingdom](https://codeforces.com/contest/1337/problem/C) `dfs and similar` `dp` `greedy` `sortings` `trees` `*1600`
 * [Little Artem](https://codeforces.com/contest/1333/problem/A) `constructive algorithms` `*1000`
 * [Math Problem](https://codeforces.com/contest/1262/problem/A) `greedy` `math` `*1100`
 * [Snow Walking Robot](https://codeforces.com/contest/1272/problem/B) `constructive algorithms` `greedy` `implementation` `*1200`

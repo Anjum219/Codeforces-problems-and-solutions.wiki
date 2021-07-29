@@ -2,10 +2,13 @@
 
 The link of each problem is attached to the problem name. Click on the problem to see the description. Go to the [code](https://github.com/Anjum219/Codeforces-problems-and-solutions) section to find the solutions named after the problems. I also attached tags beside the problems. The tag can mean a certain approach, data structure, algorithm, or Codeforces rating of that problem.
 
+* [Alternating Subsequence](https://codeforces.com/contest/1343/problem/C) `dp` `greedy` `two pointers` `*1200`
 * [Anti-Sudoku](https://codeforces.com/contest/1335/problem/D) `constructive algorithms` `implementation` `*1300`
+* [Balanced Array](https://codeforces.com/contest/1343/problem/B) `constructive algorithms` `math` `*800`
 * [Beautiful Regional Contest](https://codeforces.com/contest/1265/problem/C) `greedy` `implementation` `*1500`
 * [Beautiful String](https://codeforces.com/contest/1265/problem/A) `constructive algorithms` `greedy` `*1000`
 * [Box](https://codeforces.com/contest/1262/problem/B) `constructive algorithms` `*1200`
+* [Candies](https://codeforces.com/contest/1343/problem/A) `brute force` `math` `*900`
 * [Candies and Two Sisters](https://codeforces.com/contest/1335/problem/A) `math` `*800`
 * [Changing Volume](https://codeforces.com/contest/1255/problem/A) `math` `*800`
 * [Composite Coloring](https://codeforces.com/contest/1332/problem/B) `brute force` `constructive algorithms` `greedy` `math` `number theory` `*1400`

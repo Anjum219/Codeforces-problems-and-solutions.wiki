@@ -7,6 +7,7 @@ The link of each problem is attached to the problem name. Click on the problem t
 * [Balanced Array](https://codeforces.com/contest/1343/problem/B) `constructive algorithms` `math` `*800`
 * [Beautiful Regional Contest](https://codeforces.com/contest/1265/problem/C) `greedy` `implementation` `*1500`
 * [Beautiful String](https://codeforces.com/contest/1265/problem/A) `constructive algorithms` `greedy` `*1000`
+* [Binary Period](https://codeforces.com/contest/1342/problem/B) `constructive algorithms` `strings` `*1100`
 * [Box](https://codeforces.com/contest/1262/problem/B) `constructive algorithms` `*1200`
 * [Candies](https://codeforces.com/contest/1343/problem/A) `brute force` `math` `*900`
 * [Candies and Two Sisters](https://codeforces.com/contest/1335/problem/A) `math` `*800`
@@ -27,6 +28,9 @@ The link of each problem is attached to the problem name. Click on the problem t
 * [Linova and Kingdom](https://codeforces.com/contest/1337/problem/C) `dfs and similar` `dp` `greedy` `sortings` `trees` `*1600`
 * [Little Artem](https://codeforces.com/contest/1333/problem/A) `constructive algorithms` `*1000`
 * [Math Problem](https://codeforces.com/contest/1262/problem/A) `greedy` `math` `*1100`
+* [Nastya and Door](https://codeforces.com/contest/1341/problem/B) `greedy` `implementation` `*1300`
+* [Nastya and Rice](https://codeforces.com/contest/1341/problem/A) `math` `*900`
+* [Road To Zero](https://codeforces.com/contest/1342/problem/A) `greedy` `math` `*1000`
 * [Snow Walking Robot](https://codeforces.com/contest/1272/problem/B) `constructive algorithms` `greedy` `implementation` `*1200`
 * [Ternary XOR](https://codeforces.com/contest/1328/problem/C) `greedy` `implementation` `*1200`
 * [Three Friends](https://codeforces.com/contest/1272/problem/A) `brute force` `greedy` `math` `sortings` `*900`

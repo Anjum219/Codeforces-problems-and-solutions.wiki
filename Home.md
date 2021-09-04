@@ -30,6 +30,7 @@ The link of each problem is attached to the problem name. Click on the problem t
 * [Math Problem](https://codeforces.com/contest/1262/problem/A) `greedy` `math` `*1100`
 * [Nastya and Door](https://codeforces.com/contest/1341/problem/B) `greedy` `implementation` `*1300`
 * [Nastya and Rice](https://codeforces.com/contest/1341/problem/A) `math` `*900`
+* [Phoenix and Balance](https://codeforces.com/contest/1348/problem/A) `greedy` `math` `*800`
 * [Road To Zero](https://codeforces.com/contest/1342/problem/A) `greedy` `math` `*1000`
 * [Snow Walking Robot](https://codeforces.com/contest/1272/problem/B) `constructive algorithms` `greedy` `implementation` `*1200`
 * [Ternary XOR](https://codeforces.com/contest/1328/problem/C) `greedy` `implementation` `*1200`

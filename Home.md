@@ -38,6 +38,7 @@ The link of each problem is attached to the problem name. Click on the problem t
 * [Phoenix and Balance](https://codeforces.com/contest/1348/problem/A) `greedy` `math` `*800`
 * [Puzzle Pieces](https://codeforces.com/contest/1345/problem/A) `math` `*800`
 * [Road To Zero](https://codeforces.com/contest/1342/problem/A) `greedy` `math` `*1000`
+* [Robot Factory](https://codeforces.com/problemset/problem/1600/J) `bitmasks` `dfs and similar` `*1400`
 * [Same Parity Summands](https://codeforces.com/contest/1352/problem/B) `constructive algorithms` `math` `*1200`
 * [Skier](https://codeforces.com/contest/1351/problem/C) `data structure` `implementation` `*1400`
 * [Snow Walking Robot](https://codeforces.com/contest/1272/problem/B) `constructive algorithms` `greedy` `implementation` `*1200`

@@ -17,6 +17,7 @@ The link of each problem is attached to the problem name. Click on the problem t
 * [Changing Volume](https://codeforces.com/contest/1255/problem/A) `math` `*800`
 * [Composite Coloring](https://codeforces.com/contest/1332/problem/B) `brute force` `constructive algorithms` `greedy` `math` `number theory` `*1400`
 * [Construct the String](https://codeforces.com/contest/1335/problem/B) `constructive algorithms` `*900`
+* [Divan and a New Project](https://codeforces.com/problemset/problem/1614/B) `constructive algorithms` `sortings` `1000`
 * [Divisibility Problem](https://codeforces.com/contest/1328/problem/A) `math` `*800`
 * [Equation](https://codeforces.com/contest/1269/problem/A) `brute force` `math` `*800`
 * [Exercising Walk](https://codeforces.com/contest/1332/problem/A) `greedy` `implementation` `math` `*1100`

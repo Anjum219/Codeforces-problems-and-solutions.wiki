@@ -23,6 +23,7 @@ The link of each problem is attached to the problem name. Click on the problem t
 * [Equation](https://codeforces.com/contest/1269/problem/A) `brute force` `math` `*800`
 * [Exercising Walk](https://codeforces.com/contest/1332/problem/A) `greedy` `implementation` `math` `*1100`
 * [Fridge Lockers](https://codeforces.com/contest/1255/problem/B) `graphs` `implementation` `*1100`
+* [Fun with Even Subarrays](https://codeforces.com/problemset/problem/1631/B) `dp` `greedy`
 * [Happy Birthday, Polycarp!](https://codeforces.com/contest/1277/problem/A) `implementation` `*1000`
 * [Hilbert's Hotel](https://codeforces.com/contest/1345/problem/C) `math` `sortings` `*1600`
 * [Ichihime and Triangle](https://codeforces.com/contest/1337/problem/A) `constructive algorithms` `math` `*800`
